@@ -1,0 +1,30 @@
+{
+  "manifest_version": 3,
+  "name": "Pocketbox",
+  "short_name": "Pocketbox",
+  "description": "Your number one beatbox online: a nine-pad drum kit and twelve grooves, on any page.",
+  "version": "0.1.0",
+  "action": {
+    "default_title": "Pocketbox: show or hide the kit",
+    "default_icon": {
+      "16": "icons/icon-16.png",
+      "32": "icons/icon-32.png",
+      "48": "icons/icon-48.png",
+      "128": "icons/icon-128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon-16.png",
+    "32": "icons/icon-32.png",
+    "48": "icons/icon-48.png",
+    "128": "icons/icon-128.png"
+  },
+  "background": { "service_worker": "background.js" },
+  "permissions": ["activeTab", "scripting"],
+  "commands": {
+    "_execute_action": {
+      "suggested_key": { "default": "Alt+Shift+P" },
+      "description": "Show or hide Pocketbox"
+    }
+  }
+}
