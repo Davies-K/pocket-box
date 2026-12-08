@@ -2,6 +2,10 @@
 
 **Your number one beatbox online.**
 
+## ▶ Play it now: **[pocket-box.vercel.app](https://pocket-box.vercel.app/)**
+
+Open **<https://pocket-box.vercel.app/>** in any browser. The kit is at **[pocket-box.vercel.app/play](https://pocket-box.vercel.app/play)**. On a phone, tap **Add to home screen** to install it as an app.
+
 Pocketbox is a nine-pad drum kit you play with your computer keyboard, and a coach that teaches you to keep time. Pick a groove, hear it, then play along while Pocketbox scores every hit as perfect, good, loose or a miss. Nothing to download and no sign-up: it runs in the browser, and every sound is made live with the Web Audio API.
 
 ![The Pocketbox landing page](docs/landing.png)
