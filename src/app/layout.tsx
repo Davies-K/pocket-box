@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import RegisterServiceWorker from "@/components/RegisterServiceWorker";
 import { JetBrains_Mono, Space_Grotesk } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import "./globals.css";
 
 const sans = Space_Grotesk({
@@ -30,6 +31,7 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
       <body>
         {children}
         <RegisterServiceWorker />
+        <Analytics />
       </body>
     </html>
   );
